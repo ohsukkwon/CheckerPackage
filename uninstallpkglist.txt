@@ -1,0 +1,2 @@
+com.starbucks.co
+com.kakaopay.app
